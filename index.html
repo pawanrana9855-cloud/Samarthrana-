@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samarth Rana | Creator & Future Entrepreneur</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background-color: #0b0f19;
+            color: #f3f4f6;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #111827, #1f2937);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 2px solid #3b82f6;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #60a5fa;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            color: #9ca3af;
+            font-size: 1.1rem;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        section {
+            background: #1e293b;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            border: 1px solid #334155;
+        }
+        section h2 {
+            color: #60a5fa;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .stat-card {
+            background: #0f172a;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #3b82f6;
+        }
+        .stat-card h3 {
+            font-size: 2rem;
+            color: #38bdf8;
+            margin-bottom: 0.5rem;
+        }
+        .btn-container {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+        .btn {
+            background: #2563eb;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #1d4ed8;
+        }
+        .btn-secondary {
+            background: #059669;
+        }
+        .btn-secondary:hover {
+            background: #047857;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 0.75rem;
+            margin-bottom: 1rem;
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 6px;
+            color: white;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Samarth Rana</h1>
+        <p>Building My Dream Brand, One Step at a Time 🚀</p>
+    </header>
+
+    <div class="container">
+        <!-- About Section -->
+        <section>
+            <h2>Meri Journey</h2>
+            <p>Welcome to <strong>samarthrana.com</strong>! Main ek passionate content creator aur future entrepreneur hoon. Zero se shuru karke, 1.1K+ organic followers achieve karne aur apna Instagram channel successfully monetize karne tak ka safar ek zabardast experience raha hai. Yahan aapko meri gaming, creative content, aur business building ki journey dikhegi.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>1.1K+</h3>
+                    <p>Organic Followers</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Active</h3>
+                    <p>Monetized Channel</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Growing</h3>
+                    <p>Brand Vision</p>
+                </div>
+            </div>
+
+            <div class="btn-container">
+                <a href="https://instagram.com" target="_blank" class="btn">Instagram Main ID</a>
+                <a href="https://instagram.com" target="_blank" class="btn btn-secondary">Broadcast Channel</a>
+            </div>
+        </section>
+
+        <!-- Vision Section -->
+        <section>
+            <h2>Future Vision & Goals</h2>
+            <p>Yahan sirf content creation nahi, balki ek bada digital business khada karne ki taiyaari chal rahi hai. Gaming setups, video editing, aur engaging digital presence ke sath hum daily grow kar rahe hain.</p>
+        </section>
+
+        <!-- Contact Section -->
+        <section>
+            <h2>Work With Me / Collaborations</h2>
+            <p style="margin-bottom: 1rem;">Brands aur sponsors ke liye open! Aap yahan se seedha message bhej sakte hain.</p>
+            <form onsubmit="event.preventDefault(); alert('Aapka message mil gaya hai! Jald hi contact karenge.');">
+                <input type="text" placeholder="Aapka Naam / Brand Name" required>
+                <input type="email" placeholder="Aapki Email ID" required>
+                <textarea rows="4" placeholder="Message / Collaboration Details" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Samarth Rana. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
